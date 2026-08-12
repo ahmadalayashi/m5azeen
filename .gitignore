@@ -1,0 +1,4 @@
+/config/config.php
+/install.lock
+.DS_Store
+.claude/settings.local.json
